@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To‑Do List – Tailwind UI</title>
+  <!-- TAILWIND -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+    <script src="script.js"></script>
+</head>
+<body class="min-h-screen bg-white text-gray-800">
+  <main class="mx-auto max-w-7xl px-6 lg:px-12 py-10">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center min-h-[70vh]">
+      
+      <section class="flex justify-center">
+        <img src="https://cdn-icons-png.flaticon.com/512/2921/2921222.png" alt="To‑Do Icon" class="w-72 h-72"/>
+      </section>
+
+     
+      <section class="w-full">
+        <h1 class="text-4xl md:text-5xl font-semibold tracking-tight">To‑Do List</h1>
+
+      
+        <div class="mt-8 flex items-center gap-3">
+          <input id="taskInput" type="text" placeholder="Enter a task…" class="flex-1 rounded-full border border-gray-300 px-4 py-2"/>
+          <button type="button" onclick="addTask()" class="h-10 w-10 rounded-full bg-green-600 text-white flex items-center justify-center">
+            <i class="fas fa-plus"></i>
+          </button>
+        </div>
+
+        
+        <ul id="taskList" class="mt-8 space-y-3"></ul>
+      </section>
+    </div>
+  </main>
+
+</body>
+</html>
